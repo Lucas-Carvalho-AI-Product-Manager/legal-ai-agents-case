@@ -1,0 +1,2 @@
+# Only needed for the LLM fallback. Everything else uses the standard library.
+anthropic>=0.40
